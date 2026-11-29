@@ -90,6 +90,7 @@ A curated list of CNC (Computer Numerical Control) and Digital Fabrication resou
 ### Vector Related
 - [CNC Hershey Font (Single Line Font) Tool](https://msurguy.github.io/cnc-text-tool/) - Single line (instead of outline) fonts are great for fast CNC engraving and also work better for things like LED signs. Browser based tool producing SVG output ([Maksim Surguy](https://github.com/msurguy))
 - [Calligrapher.ai](https://www.calligrapher.ai/?) - Realistic computer-generated handwriting, SVG output.
+- [CleanDXF](https://cleandxf.com) - Browser-based PNG/JPG/SVG to DXF (R2000/R12) and G-code converter with duplicate-line removal; runs client-side.
 - [MakerCase](https://www.makercase.com/) - web-based application for designing boxes or project cases for laser cutters and CNC routers. Generates SVG or DXF files.
 - [Maze Generator](https://www.mazegenerator.net/) - Maze Generator, free to use for private projects, commercial license available.
 - [Rad Lines](https://github.com/msurguy/rad-lines) - Generats vector line artworks for plotting / laser engraving / CNC machining or marketing purposes. ([Maksim Surguy](https://github.com/msurguy))
