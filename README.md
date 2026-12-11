@@ -34,6 +34,7 @@ A curated list of CNC (Computer Numerical Control) and Digital Fabrication resou
 - [Mastering Fusion 360](https://www.cadclass.org/pages/book) - Step by step projects for Fusion 360 for CNC and 3D printing. ([Jake Sugden & Joshua Manley, SliceForm LLC](https://www.cadclass.org/))
 
 ### Feeds and Speeds
+- [ChipLoad Lab](https://chiploadlab.com) - Free, no-signup CNC router feeds, speeds, and chip load calculator (Imperial & Metric) for plywood, cast acrylic, HDPE, ACM, and 6061 aluminum, with machine-rigidity scaling and rubbing/melting warnings.
 - [Fablab Speed and Feeds Calculator](https://pub.pages.cba.mit.edu/feed_speeds/) - Basic feeds & speeds calculator. Not a replacement for understanding feeds & speeds.
 - [G-Wizard](https://www.cnccookbook.com/cnccookbook-g-wizard-software/) - Feeds & Speeds calculator running on Windows. ([CNC Cookbook](https://www.cnccookbook.com/))
 - [PreciseBits Feed and Speed Calculators](https://www.precisebits.com/calc)
