@@ -43,6 +43,7 @@ A curated list of CNC (Computer Numerical Control) and Digital Fabrication resou
 - [SFM to RPM](https://www.cnccookbook.com/what-is-sfm-plus-sfm-to-rpm/) - What is Surface Feet per Minute and converting to spindle speed. ([CNC Cookbook](https://www.cnccookbook.com/))
 - [CNC Routing: Speeds and Feeds](https://calbryant.uk/blog/cnc-routing-speeds-and-feeds/) - Chip load, feeds and speeds, flute types, DOC (Depth Of Cut), oh my! ([Cal Bryant](https://calbryant.uk/))
 - [Understanding V-Bits for VCarving](https://www.learnyourcnc.com/blog/cnc-tip-understanding-vcarving) - Good visual for understanding cut width vs cut depth for different angle V-Bits. ([Kyle Ely, Learn Your CNC](https://www.learnyourcnc.com/)
+- [CuttingToolsAI](https://cuttingtoolsai.eu) - Free, brand-neutral carbide grade cross-reference and ISO insert designation decoder, for choosing inserts for metal cutting across manufacturers.
 
 ### Workholding
 - [8 Ways to Hold Material in Place...](https://www.learnyourcnc.com/blog/8-ways-to-hold-material-in-place-while-machining-with-a-cnc-router) - ...While Machining with a CNC Router ([Kyle Ely, Learn Your CNC](https://www.learnyourcnc.com/).
