@@ -103,6 +103,7 @@ Software to process images to something that can be CNC'd.
 - [Vector Halftone Maker](https://halftone.xoihazard.com/) - Dot halftone generator, with many options.
 - [F-Engrave](https://www.scorchworks.com/Fengrave/fengrave.html) - G-Code generator for Engraving and V-Carving. Input can be text with a font (CXF or TTF font), image (bitmap, PNG etc.) or DXF data.
 - [Halftoner, Reactor](https://jasondorie.com/page_cnc.html) = Halftone & Reaction/diffusion image generators.
+- [PhotoToLaser](https://www.phototolaser.com) - Browser-local laser photo dithering (Jarvis/Stucki, embedded DPI) and true 16-bit grayscale 3D relief depth map generator for LightBurn, diode, CO2, and fiber lasers.
 
 ### Terrain Related
 Working with maps, terestrial and other
