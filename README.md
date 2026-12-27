@@ -68,7 +68,7 @@ A curated list of CNC (Computer Numerical Control) and Digital Fabrication resou
  - [Carbide Create, Carvide 3D](https://carbide3d.com/carbidecreate/) - CAD/CAM. (Windows/Mac)
  - [Easel, Inventables](https://www.inventables.com/technologies/easel) - CAD/CAM. (cloud)
  - [PixelCNC: CAM For Artists](https://www.deftware.org/) - CAD/CAM. (Windows) 
-- [HybridCAM](https://github.com/BrutaliAtklats/hybridcam) - Offline 2.5D/3D CAD/CAM, woodworking suite (plywood nesting with dogbones, V-carve inlays, spoilboard/keyhole wizards), 3D relief sculpting, and direct GRBL USB control. (Windows 64-bit & 32-bit, free for hobbyists)
+ - [HybridCAM](https://github.com/BrutaliAtklats/hybridcam) - Offline 2.5D/3D CAD/CAM, woodworking suite (plywood nesting with dogbones, V-carve inlays, spoilboard/keyhole wizards), 3D relief sculpting, and direct GRBL USB control. (Windows/Mac/Linux, free for hobbyists)
  - [FreeCAD](https://www.freecad.org/) - CAD, 3D parametric modeler. (Windows/Mac/Linux, opensource)
    - [Freecad User Book](https://bassmatifreecad.github.io/FreecadUserBook/en/) - A users journey learning Freecad.
  - [Mach3/Mach4, Newfangled Solutions](https://www.machsupport.com/) - CNC Control software. (Windows) 
@@ -99,7 +99,7 @@ A curated list of CNC (Computer Numerical Control) and Digital Fabrication resou
 
 ### Photo Techniques
 Software to process images to something that can be CNC'd.
-- [StippleGen](https://github.com/evil-mad/stipplegen) - Processing application that can create stipple drawings and â€œTSP art,â€ from image files. ([Evil Mad Scientist Laboratories](https://www.evilmadscientist.com/))
+- [StippleGen](https://github.com/evil-mad/stipplegen) - Processing application that can create stipple drawings and “TSP art,” from image files. ([Evil Mad Scientist Laboratories](https://www.evilmadscientist.com/))
 - [PicPerf](http://gofabmo.org/fabmo-picperf-app/) - Simular to Photo VCarve, but with circle/square/hex dots instead of lines. ([FabMo](http://gofabmo.org/))
 - [Vector Halftone Maker](https://halftone.xoihazard.com/) - Dot halftone generator, with many options.
 - [F-Engrave](https://www.scorchworks.com/Fengrave/fengrave.html) - G-Code generator for Engraving and V-Carving. Input can be text with a font (CXF or TTF font), image (bitmap, PNG etc.) or DXF data.
@@ -110,7 +110,7 @@ Working with maps, terestrial and other
 - [Carving 3D Terrain Topographic Relief Maps on a CNC Machine](https://www.instructables.com/Carving-3D-Terrain-Topographic-Relief-Maps-on-a-CN/) - Step by Step Instructable.
 - [Terrain Relief Models, Unabridged](https://community.carbide3d.com/t/terrain-relief-models-unabridged/14713) - Tips & workflow for working with terrain maps. ([Carbide 3D](https://carbide3d.com/))
 - [Moon Trek](https://trek.nasa.gov/moon/#v=0.1&x=-20.13793907748061&y=9.525146306697042&z=7&p=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A104903&d=&locale=&b=moon) - NASA provide tools to explore lunar maps & data, including download digital models that can be CNC carved or 3D printed.
-- [3D Printed Moon Copernicus Crater Desk DÃ©cor](https://www.instructables.com/3D-Printed-Moon-Copernicus-Crater-Desk-D%C3%A9cor/) - Instructable for 3D printing a lunar landscape, but applicable for CNC machining.
+- [3D Printed Moon Copernicus Crater Desk Décor](https://www.instructables.com/3D-Printed-Moon-Copernicus-Crater-Desk-D%C3%A9cor/) - Instructable for 3D printing a lunar landscape, but applicable for CNC machining.
 - [How to Carve the Lunar Surface](https://www.instructables.com/How-to-Carve-the-Lunar-Surface-with-CNC/) - Instructable for CNC carving a lunar surface.
 
 ### YouTube Channels
