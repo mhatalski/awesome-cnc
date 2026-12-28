@@ -68,6 +68,7 @@ A curated list of CNC (Computer Numerical Control) and Digital Fabrication resou
  - [Carbide Create, Carvide 3D](https://carbide3d.com/carbidecreate/) - CAD/CAM. (Windows/Mac)
  - [Easel, Inventables](https://www.inventables.com/technologies/easel) - CAD/CAM. (cloud)
  - [PixelCNC: CAM For Artists](https://www.deftware.org/) - CAD/CAM. (Windows) 
+ - [HybridCAM](https://github.com/BrutaliAtklats/hybridcam) - Offline 2.5D/3D CAD/CAM, woodworking suite (plywood nesting with dogbones, V-carve inlays, spoilboard/keyhole wizards), 3D relief sculpting, and direct GRBL USB control. (Windows/Mac/Linux, free for hobbyists)
  - [FreeCAD](https://www.freecad.org/) - CAD, 3D parametric modeler. (Windows/Mac/Linux, opensource)
    - [Freecad User Book](https://bassmatifreecad.github.io/FreecadUserBook/en/) - A users journey learning Freecad.
  - [Mach3/Mach4, Newfangled Solutions](https://www.machsupport.com/) - CNC Control software. (Windows) 
