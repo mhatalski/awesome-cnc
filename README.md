@@ -70,6 +70,7 @@ A curated list of CNC (Computer Numerical Control) and Digital Fabrication resou
  - [PixelCNC: CAM For Artists](https://www.deftware.org/) - CAD/CAM. (Windows) 
  - [FreeCAD](https://www.freecad.org/) - CAD, 3D parametric modeler. (Windows/Mac/Linux, opensource)
    - [Freecad User Book](https://bassmatifreecad.github.io/FreecadUserBook/en/) - A users journey learning Freecad.
+ - [Cheese Shop](https://james90630.github.io/cheeseshop/) - CAM, type in sizes and get G-code for GRBL, FluidNC or LinuxCNC. (Browser, opensource)
  - [Mach3/Mach4, Newfangled Solutions](https://www.machsupport.com/) - CNC Control software. (Windows) 
  - [grbl](https://github.com/grbl/grbl) - CNC control software. (Atmega 328, Arduino)
  - [NCneticNpp (NotePad++ GCode plugin)](https://github.com/NCalu/NCneticNpp) - Simulate/Plot g-code files directly in Notepad++
